@@ -1,1 +1,37 @@
-自己将这段时间做动效的需求，整理成了一个skill，后续会不断的优化和更新，这是我第一次上传，已经是自己更新后的第四个版本了
+# MoBei 设计技能集
+
+把日常设计中反复遇到的问题，整理成可以直接调用的 Codex 技能。
+
+<!-- skills:start -->
+
+## 选一个技能开始
+
+| 技能 | 适合做什么 |
+| --- | --- |
+| [MoBei 高张力字体海报](./mobei-type-poster/SKILL.md) | 把主题、情绪与对话转成高张力中英文字体海报，支持系列设计与矢量交付 |
+| [动效设计](./motion-design/SKILL.md) | 沿用个人风格设计与评审动效，优化交互节奏并交付预览和素材 |
+
+[![《LOST IN PROMPT》系列海报](./mobei-type-poster/references/lost-in-prompt.png)](./mobei-type-poster/references/art-direction.md)
+
+## 在 Codex 中使用
+
+将所需的技能文件夹完整放入 `~/.codex/skills/`，再在新对话中输入技能名和你的需求。
+
+**[MoBei 高张力字体海报](./mobei-type-poster/)** · `$mobei-type-poster`
+
+> 用 $mobei-type-poster 把这段对话做成一组高张力字体海报，让字形表现情绪，交付可在 Illustrator 打开的 SVG。
+
+**[动效设计](./motion-design/)** · `$motion-design`
+
+> 使用 $motion-design，参考我的现有作品优化这段动效，保留原构图和材质，给出可重播的对照预览。
+
+## 最近更新
+
+- [2026-12-22](https://github.com/zrh1106-prog/-skill-/commit/35d51b661091341376a289701d3a471d62f11db4) · 新增「MoBei 高张力字体海报」
+- [2026-12-22](https://github.com/zrh1106-prog/-skill-/commit/a7850a1d471ae25bdeda87a00fa11b2fff938280) · 新增「动效设计」
+
+<!-- skills:end -->
+
+## 第一次上传时的记录
+
+> 自己将这段时间做动效的需求，整理成了一个skill，后续会不断的优化和更新，这是我第一次上传，已经是自己更新后的第四个版本了
