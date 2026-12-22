@@ -1,0 +1,4 @@
+interface:
+  display_name: "MoBei 高张力字体海报"
+  short_description: "把主题、情绪与对话转成高张力中英文字体海报，支持系列设计与矢量交付"
+  default_prompt: "用 $mobei-type-poster 把这段对话做成一组高张力字体海报，让字形表现情绪，交付可在 Illustrator 打开的 SVG。"
