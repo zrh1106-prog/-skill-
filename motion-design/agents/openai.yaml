@@ -1,0 +1,6 @@
+interface:
+  display_name: "动效设计"
+  short_description: "沿用个人风格设计与评审动效，优化交互节奏并交付预览和素材"
+  default_prompt: "使用 $motion-design，参考我的现有作品优化这段动效，保留原构图和材质，给出可重播的对照预览。"
+policy:
+  allow_implicit_invocation: true
