@@ -1,6 +1,6 @@
 ---
 name: motion-design
-description: 设计、实现、评审和迭代 UI 动效。适用于“按我的动效风格”“只调节奏”“照录屏拆解”、跟手与长按反馈、数值变化、加载与解锁、角色动作提示词和视频衔接，以及交互预览与动效素材交付。
+description: 设计、实现、评审和迭代 UI 动效。适用于“按我的动效风格”“只调节奏”“照录屏拆解”、页签与列表转场、悬浮球吸附、翻卡与拖动排序、跟手与长按反馈、数值变化、加载与解锁、角色动作提示词和视频衔接，以及交互预览与动效素材交付。
 ---
 
 # 动效设计
@@ -22,7 +22,8 @@ description: 设计、实现、评审和迭代 UI 动效。适用于“按我的
 |---|---|
 | 沿用个人风格、材质选择、同系列强弱、模糊反馈 | [风格与调参](references/personal-motion-style.md) |
 | 参考录屏、节奏、版本对照、动图帧时长 | [节奏评审](references/timing-review.md) |
-| 玻璃气泡、加载、语音、卡片、解锁与辉光 | [UI 动效](references/ui-motion.md) |
+| 页签与名片视差、原地搜索与管理、卡架回弹、悬浮球吸附、翻卡、置顶与排序 | [个人主页、列表与卡片动效](references/profile-motion.md) |
+| 玻璃气泡、加载、语音、卡片折叠、解锁与辉光 | [UI 动效](references/ui-motion.md) |
 | 长按消融与回流、下拉刷新、翻页、吊牌 | [手势与材质](references/gesture-material-motion.md) |
 | 数值增减、注水、连续到账、滑动提示、可点击横幅 | [数值与提示](references/feedback.md) |
 | 角色表演、待机、情绪视频提示词及衔接 | [角色动作](references/character-motion.md) |
