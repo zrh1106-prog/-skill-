@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互设计"
+  short_description: "按我的交互设计方法梳理操作流程、评审体验、制作可操作原型和验收说明"
+  default_prompt: "使用 $interaction-design，按我的交互设计方法走查这个流程，找出最容易误操作的一步，给出改法和验收方法。"
