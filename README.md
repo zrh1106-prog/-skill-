@@ -32,6 +32,7 @@
 
 ## 最近更新
 
+- [2026-12-23](https://github.com/zrh1106-prog/-skill-/commit/daeaa055236de96f8d028072d3a0059557e8474d) · 更新「交互设计」的使用说明、原型与验收、从个人主页复用交互，更新「动效设计」的使用说明、个人主页、列表与卡片动效
 - [2026-12-23](https://github.com/zrh1106-prog/-skill-/commit/36fba4581f92214de6f174043b0123608150bb7a) · 新增「交互设计」
 - [2026-12-22](https://github.com/zrh1106-prog/-skill-/commit/35d51b661091341376a289701d3a471d62f11db4) · 新增「MoBei 高张力字体海报」
 - [2026-12-22](https://github.com/zrh1106-prog/-skill-/commit/a7850a1d471ae25bdeda87a00fa11b2fff938280) · 新增「动效设计」
