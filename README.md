@@ -8,6 +8,7 @@
 
 | 技能 | 适合做什么 |
 | --- | --- |
+| [交互设计](./interaction-design/SKILL.md) | 按我的交互设计方法梳理操作流程、评审体验、制作可操作原型和验收说明 |
 | [MoBei 高张力字体海报](./mobei-type-poster/SKILL.md) | 把主题、情绪与对话转成高张力中英文字体海报，支持系列设计与矢量交付 |
 | [动效设计](./motion-design/SKILL.md) | 沿用个人风格设计与评审动效，优化交互节奏并交付预览和素材 |
 
@@ -16,6 +17,10 @@
 ## 在 Codex 中使用
 
 将所需的技能文件夹完整放入 `~/.codex/skills/`，再在新对话中输入技能名和你的需求。
+
+**[交互设计](./interaction-design/)** · `$interaction-design`
+
+> 使用 $interaction-design，按我的交互设计方法走查这个流程，找出最容易误操作的一步，给出改法和验收方法。
 
 **[MoBei 高张力字体海报](./mobei-type-poster/)** · `$mobei-type-poster`
 
@@ -27,6 +32,7 @@
 
 ## 最近更新
 
+- [2026-12-23](https://github.com/zrh1106-prog/-skill-/commit/36fba4581f92214de6f174043b0123608150bb7a) · 新增「交互设计」
 - [2026-12-22](https://github.com/zrh1106-prog/-skill-/commit/35d51b661091341376a289701d3a471d62f11db4) · 新增「MoBei 高张力字体海报」
 - [2026-12-22](https://github.com/zrh1106-prog/-skill-/commit/a7850a1d471ae25bdeda87a00fa11b2fff938280) · 新增「动效设计」
 
