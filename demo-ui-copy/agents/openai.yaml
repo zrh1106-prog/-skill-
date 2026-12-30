@@ -1,0 +1,4 @@
+interface:
+  display_name: "Demo 界面用语"
+  short_description: "制作或修改交互原型时，精简用户提示，核对手势、操作结果与出错后的下一步"
+  default_prompt: "用 $demo-ui-copy 优化这个 Demo 的用户提示，逐步核对引导、按钮和反馈是否符合实际操作。"
