@@ -8,6 +8,7 @@
 
 | 技能 | 适合做什么 |
 | --- | --- |
+| [Demo 界面用语](./demo-ui-copy/SKILL.md) | 制作或修改交互原型时，精简用户提示，核对手势、操作结果与出错后的下一步 |
 | [交互设计](./interaction-design/SKILL.md) | 按我的交互设计方法梳理操作流程、评审体验、制作可操作原型和验收说明 |
 | [MoBei 高张力字体海报](./mobei-type-poster/SKILL.md) | 把主题、情绪与对话转成高张力中英文字体海报，支持系列设计与矢量交付 |
 | [动效设计](./motion-design/SKILL.md) | 沿用个人风格设计与评审动效，优化交互节奏并交付预览和素材 |
@@ -17,6 +18,10 @@
 ## 在 Codex 中使用
 
 将所需的技能文件夹完整放入 `~/.codex/skills/`，再在新对话中输入技能名和你的需求。
+
+**[Demo 界面用语](./demo-ui-copy/)** · `$demo-ui-copy`
+
+> 用 $demo-ui-copy 优化这个 Demo 的用户提示，逐步核对引导、按钮和反馈是否符合实际操作。
 
 **[交互设计](./interaction-design/)** · `$interaction-design`
 
@@ -32,6 +37,7 @@
 
 ## 最近更新
 
+- [2026-12-30](https://github.com/zrh1106-prog/-skill-/commit/83d95d4ff6137b2e6afe94a11e45cf42660b0648) · 新增「Demo 界面用语」
 - [2026-12-23](https://github.com/zrh1106-prog/-skill-/commit/daeaa055236de96f8d028072d3a0059557e8474d) · 更新「交互设计」的使用说明、原型与验收、从个人主页复用交互，更新「动效设计」的使用说明、个人主页、列表与卡片动效
 - [2026-12-23](https://github.com/zrh1106-prog/-skill-/commit/36fba4581f92214de6f174043b0123608150bb7a) · 新增「交互设计」
 - [2026-12-22](https://github.com/zrh1106-prog/-skill-/commit/35d51b661091341376a289701d3a471d62f11db4) · 新增「MoBei 高张力字体海报」
